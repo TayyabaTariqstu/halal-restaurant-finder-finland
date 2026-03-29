@@ -5,27 +5,38 @@ A modern React-based application designed to help users discover halal-certified
 
 ## Features
 
-🗺️ Interactive map using Leaflet
-📍 Dynamic restaurant markers with color coding
-🔍 Search restaurants by name 
-🍴 Filter restaurants by cuisine
-📍 "Near Me" feature using browser geolocation
-🏷️ Halal status badges (Certified / Friendly)
-📱 Clean UI with Tailwind CSS
+- 🗺️ Interactive map using Leaflet
+- 📍 Dynamic restaurant markers with color coding
+- 🔍 Search restaurants by name
+- 🍴 Filter restaurants by cuisine
+- 📍 "Near Me" feature using browser geolocation
+- 🏷️ Halal status badges (Certified / Friendly)
+- 📱 Clean and responsive UI with Tailwind CSS
 
 
 ## 🧠 Tech Stack
-Frontend: React (Vite)
-Styling: Tailwind CSS (v4)
-Map: React Leaflet
-Data Source: Google Sheets (CSV)
-Utilities: PapaParse, Geolib
+- **Frontend**: React (Vite)
+- **Styling**: Tailwind CSS (v4)
+- **Map**: React Leaflet
+- **Data Source**: Google Sheets (CSV)
+- **Utilities**: PapaParse, Geolib
 
 ## 📊 Data Source
 
 Restaurant data is fetched from a public Google Sheet (CSV format):
 
-Includes: name, address, city, latitude, longitude, cuisine, halal status, phone, website, hours
+**Columns included:**
+- Name
+- Address
+- City
+- Latitude
+- Longitude
+- Cuisine
+- Halal Status
+- Phone
+- Website
+- Hours
+
 Data is parsed and transformed into usable JavaScript objects using PapaParse
 
 ## ⚙️ How to Run Locally
